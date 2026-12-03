@@ -1,29 +1,24 @@
-# CSV Clean Toolkit
+# CSV Clean Toolkit — free
 
-Clean messy CSV files in one command — install-free Python 3.9+ (standard library only).
+Clean messy CSV files in one command: normalize headers (trim, dedupe with `_2`), trim cells, drop empty rows, remove exact duplicates, auto-detect UTF-8/BOM vs GB18030 (Chinese Excel), Markdown summary report (missing counts, numeric min/max/mean).
 
-Messy Excel/CSV exports? This tool normalizes headers (trim, dedupe with `_2` suffix), trims every cell, drops fully-empty rows, removes exact duplicate rows, auto-detects UTF-8/BOM vs GB18030 (Chinese Excel), and writes a Markdown summary report (per-column missing counts, numeric min/max/mean).
+Install-free Python 3.9+ (standard library only). Everything runs locally; your files never leave your machine.
 
 ```bash
 python3 csvclean.py messy.csv -o cleaned.csv --report report.md
 ```
 
-## Example
+Run the included self-tests: `python3 test_*.py`
 
-Input (`sample_messy.csv` in this repo): duplicate `金额` headers, padded cells, 2 exact duplicate rows, 1 empty row.
+## Don't want to run it yourself?
 
-Output: 7 rows → 4 rows, headers `姓名, 城市, 金额, 金额_2, 备注`, plus a report:
+**Done-for-you data cleaning service:** email your messy CSV/Excel export to scapking@muse.ai — get the cleaned file + summary report back within 24 hours. 5 USDT per file (3 USDT/file for 5+ files), USDT-TRC20. Files are processed locally and deleted after delivery. Custom scripts from 29 USDT.
 
-| Column | Missing | Numeric count | Min | Max | Mean |
-|---|---|---|---|---|---|
-| 金额 | 1 | 3 | 100 | 300 | 200.2 |
+Details: https://project-eternal-org.github.io/
 
-## Get the full tool
+## More from PROJECT ETERNAL
 
-The complete toolkit (tool + sample + self-tests) is sold for 19 USDT (TRC20), delivered by email after on-chain verification:
-https://telegra.ph/CSV-Clean-Toolkit--clean-messy-CSV-files-in-one-command-12-02
-
-Support: scapking@muse.ai
+- Freelancer Business Templates Pack, AI Prompts for Office & Data Work (102 prompts), Python Automation for Office Workers mini-guide — see the home page.
 
 ---
-PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking.
+PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking. MIT licensed.
